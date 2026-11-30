@@ -4,7 +4,7 @@
   --gold: #B8975A;
   --gold-dark: #9A7B42;
   --gold-text: #826528;   /* deeper gold for small text: reads clearly on ivory */
-  --sage: #7E8A6B;
+  --dusty-blue: #647A92;
   --text: #2F2B28;
   --muted: #6F665F;
   --serif: 'Cormorant Garamond', 'Garamond', 'Times New Roman', Georgia, serif;
@@ -269,7 +269,7 @@ a { color: inherit; }
 .paper .ent-title { margin-top: 0; }
 .ent-title::before, .ent-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(184,151,90,.6)); }
 .ent-title::after { background: linear-gradient(90deg, rgba(184,151,90,.6), transparent); }
-.ent-group h3 { font-family: var(--script); font-weight: 400; font-size: clamp(2rem, 1.7rem + 1.2vw, 2.6rem); color: var(--sage); line-height: 1.1; margin: 0 0 .6rem; }
+.ent-group h3 { font-family: var(--script); font-weight: 400; font-size: clamp(2rem, 1.7rem + 1.2vw, 2.6rem); color: var(--dusty-blue); line-height: 1.1; margin: 0 0 .6rem; }
 .ent-list { list-style: none; padding: 0; margin: 0; font-size: var(--step-0); line-height: 1.8; letter-spacing: .015em; }
 .ent-list .amp { font-family: var(--script); color: var(--gold); font-size: 1.3em; line-height: 1; }
 .ent-role { display: block; margin-top: .75rem; font-size: 1rem; font-style: italic; line-height: 1.5; color: var(--gold-text); }
@@ -284,7 +284,7 @@ a { color: inherit; }
 
 /* Entourage envelopes: each group is a sheet of paper rising out of an open envelope */
 .envelopes { display: grid; gap: clamp(56px, 9vw, 96px); max-width: 760px; margin: 0 auto; }
-.envelope { --pocket: clamp(110px, 18vw, 160px); --flap: clamp(90px, 16vw, 150px); --env: #A9B396; --env-dark: #97A283;
+.envelope { --pocket: clamp(110px, 18vw, 160px); --flap: clamp(90px, 16vw, 150px); --env: #9FB1C3; --env-dark: #8DA0B4;
   position: relative; padding: var(--flap) 0 22px; }
 .env-back { position: absolute; left: 0; right: 0; bottom: 0; top: var(--flap); background: var(--env-dark); border-radius: 4px; }
 .env-flap { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--flap) + 1px); background: var(--env-dark);
@@ -298,7 +298,7 @@ a { color: inherit; }
   background:
     linear-gradient(to top right, var(--env) 49.6%, transparent 50%) left / 50% 100% no-repeat,
     linear-gradient(to top left, var(--env) 49.6%, transparent 50%) right / 50% 100% no-repeat,
-    linear-gradient(#B3BCA1, #A3AD90);
+    linear-gradient(#AEBFCF, #A1B3C5);
   clip-path: polygon(0 0, 50% 42%, 100% 0, 100% 100%, 0 100%);
   border-radius: 0 0 4px 4px; box-shadow: 0 18px 30px -22px rgba(47,43,40,.45); }
 .env-seal { position: absolute; z-index: 3; left: 50%; bottom: calc(var(--pocket) * .58); transform: translate(-50%, 50%);
@@ -312,7 +312,7 @@ a { color: inherit; }
 .env-anim .envelope { opacity: 1; transform: none; }
 .env-anim .env-flap { z-index: 0; transform-origin: 50% 100%; transition: transform .7s cubic-bezier(.4,0,.2,1), z-index 0s .35s; }
 .env-anim .paper { transition: transform 1.4s cubic-bezier(.22,.8,.24,1) .55s; }
-.env-anim .envelope:not(.open) .env-flap { transform: scaleY(-1); z-index: 3; background: #A3AD90; }
+.env-anim .envelope:not(.open) .env-flap { transform: scaleY(-1); z-index: 3; background: #A1B3C5; }
 /* Closed: just the top of the paper peeks out above the pocket */
 .env-anim .envelope:not(.open) .paper { transform: translateY(calc(100% - var(--pocket) - 36px)); }
 .env-anim .envelope:not(.open) .env-seal { transform: translate(-50%, 50%) scale(.6); opacity: 0; }
@@ -326,15 +326,15 @@ a { color: inherit; }
 .env-back { overflow: hidden; }
 .env-back::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 18px;
   background: linear-gradient(rgba(47,43,40,.22), rgba(47,43,40,0)); }
-.env-back::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: rgba(60,66,48,.45); box-shadow: 0 2px 0 rgba(255,255,255,.4); }
-.env-flap { background: linear-gradient(to top, #8E997B 0%, var(--env-dark) 22%, #A1AB8E 100%); }
-.env-anim .envelope:not(.open) .env-flap { background: linear-gradient(to top, #8E997B 0%, #A3AD90 25%, #ADB69B 100%); }
+.env-back::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: rgba(44,58,74,.45); box-shadow: 0 2px 0 rgba(255,255,255,.4); }
+.env-flap { background: linear-gradient(to top, #7C8FA3 0%, var(--env-dark) 22%, #99ACC0 100%); }
+.env-anim .envelope:not(.open) .env-flap { background: linear-gradient(to top, #7C8FA3 0%, #A1B3C5 25%, #ABBCCD 100%); }
 
 /* Smaller envelopes (one secondary-sponsor pair each), two per row on wider screens */
 .env-row { display: grid; gap: clamp(56px, 9vw, 96px); }
 .envelope.env-small { --pocket: clamp(90px, 13vw, 120px); --flap: clamp(70px, 11vw, 100px); }
 .env-small .paper { padding-left: clamp(14px, 3vw, 28px); padding-right: clamp(14px, 3vw, 28px); }
-.env-small .ent-title { gap: 10px; font-size: .64rem; letter-spacing: .26em; }
+.env-small .ent-title { gap: 10px; font-size: 1.05rem; letter-spacing: .02em; }
 @media (min-width: 720px) {
   .env-row { grid-template-columns: 1fr 1fr; gap: 72px 32px; }
 }
