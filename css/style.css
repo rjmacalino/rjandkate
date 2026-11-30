@@ -365,3 +365,6 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .js .swatches span, .js .swatches small, .js .guide img { transition: none; transform: none; opacity: 1; clip-path: none; }
 }
+
+/* A second heading inside one entourage column (Flower Escort under Flower Girls) */
+.ent-group ul + h3 { margin-top: 1.75rem; }
