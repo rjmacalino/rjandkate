@@ -203,7 +203,7 @@ a { color: inherit; }
   opacity: 0; visibility: hidden; transition: opacity .4s var(--ease), visibility .4s;
 }
 .lightbox.open { opacity: 1; visibility: visible; }
-.lightbox img { max-width: 92vw; max-height: 86vh; object-fit: contain; }
+.lightbox img { max-width: 92vw; max-height: 78vh; object-fit: contain; margin-bottom: 40px; }   /* room for the download button */
 .lightbox button {
   position: absolute; background: none; border: 0; color: #fff; cursor: pointer;
   width: 52px; height: 52px; font-size: 2.4rem; line-height: 1; opacity: .8;
@@ -390,3 +390,9 @@ a { color: inherit; }
 .gift-name { margin: 1.1rem 0 .1rem; font-weight: 500; letter-spacing: .04em; }
 .gift-number { margin: 0; color: var(--muted); letter-spacing: .06em; }
 .gift-tip { margin-top: 2rem; }
+
+/* Lightbox download button: saves the full-size photo */
+.lightbox .lb-download { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+  color: #fff; border: 1px solid rgba(255,255,255,.6); background: rgba(20,18,16,.35); min-height: 44px; padding: 10px 24px; }
+.lightbox .lb-download:hover { background: #fff; color: var(--text); border-color: #fff; }
+@media (max-height: 560px) { .lightbox .lb-download { bottom: 8px; } }

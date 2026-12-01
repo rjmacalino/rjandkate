@@ -134,9 +134,12 @@ window.addEventListener('resize', () => {
 const lb = document.getElementById('lightbox');
 const lbImg = document.getElementById('lbImg');
 let cur = 0;
+const lbDownload = document.getElementById('lbDownload');
 function openLb(i) {
   cur = (i + PHOTOS.length) % PHOTOS.length;
   lbImg.src = 'images/full/' + PHOTOS[cur];
+  lbDownload.href = lbImg.src;
+  lbDownload.download = 'rj-and-kate-' + (cur + 1) + '.jpg';
   lb.classList.add('open');
   lb.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
