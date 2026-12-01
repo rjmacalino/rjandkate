@@ -381,3 +381,12 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .js .swatches span, .js .swatches small, .js .attire-figure img { transition: none; transform: none; opacity: 1; clip-path: none; }
 }
+
+/* Gifts: QR codes on white so they scan cleanly; only a name and the last digits underneath */
+.gift-codes { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(24px, 6vw, 64px); margin: 2.5rem auto 0; }
+.gift { margin: 0; width: min(280px, 100%); background: #fff; border: 1px solid rgba(184,151,90,.35); padding: 28px 28px 24px; }
+.gift-bank { font-size: var(--step-1); font-weight: 500; letter-spacing: .02em; margin-bottom: 1rem; }
+.gift img { width: 100%; max-width: 224px; height: auto; margin: 0 auto; }
+.gift-name { margin: 1.1rem 0 .1rem; font-weight: 500; letter-spacing: .04em; }
+.gift-number { margin: 0; color: var(--muted); letter-spacing: .06em; }
+.gift-tip { margin-top: 2rem; }
