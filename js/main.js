@@ -190,3 +190,14 @@ if (envelopes.length) {
   window.addEventListener('resize', onEnvScroll);
   checkEnvelopes();
 }
+
+// ===== Prenup film: show a photo with a play button; load the YouTube player only when pressed =====
+const filmPlay = document.getElementById('filmPlay');
+if (filmPlay) filmPlay.addEventListener('click', () => {
+  const frame = document.createElement('iframe');
+  frame.src = 'https://www.youtube-nocookie.com/embed/' + filmPlay.dataset.video + '?autoplay=1&rel=0&playsinline=1';
+  frame.title = 'Rj and Kate prenup film';
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.allowFullscreen = true;
+  filmPlay.replaceWith(frame);
+});
