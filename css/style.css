@@ -26,7 +26,7 @@ html { scroll-behavior: smooth; scroll-padding-top: var(--nav-h); -webkit-text-s
    Wikimedia Commons, recoloured dusty blue */
 body {
   margin: 0;
-  background: url('../images/bg/botanical.png') 0 0 / 1100px auto, url('../images/bg/grain.png'), var(--ivory);
+  background: url('../images/bg/botanical.webp') 0 0 / 1100px auto, url('../images/bg/grain.png'), var(--ivory);
   color: var(--text);
   font-family: var(--serif);
   font-weight: 500;
