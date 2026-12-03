@@ -293,7 +293,7 @@ a { color: inherit; }
   clip-path: polygon(0 0, 50% 42%, 100% 0, 100% 100%, 0 100%);
   border-radius: 0 0 4px 4px; box-shadow: 0 18px 30px -22px rgba(47,43,40,.45); }
 .env-seal { position: absolute; z-index: 3; left: 50%; bottom: calc(var(--pocket) * .58); transform: translate(-50%, 50%);
-  width: clamp(60px, 9vw, 76px); aspect-ratio: 1; background: url('../images/seal.png') center / contain no-repeat;
+  width: clamp(60px, 9vw, 76px); aspect-ratio: 1; background: url('../images/seal.png?v=202612031200') center / contain no-repeat;
   font-size: 0; color: transparent; }   /* gold wax seal with the R&K monogram */
 
 /* Envelope animation (plays once per page load): flap opens, then the paper slides up out of the pocket.
