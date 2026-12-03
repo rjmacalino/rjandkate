@@ -98,7 +98,7 @@ function addPhoto(idx) {
   const b = document.createElement('button');
   b.setAttribute('aria-label', 'Open photo ' + (idx + 1));
   const h = Math.round(600 * ratio(f));
-  b.innerHTML = '<img src="images/thumb/' + f + '" alt="Rj and Kate" width="600" height="' + h + '" loading="lazy" decoding="async">';
+  b.innerHTML = '<img src="images/thumb/' + f + '" alt="RJ and Kate" width="600" height="' + h + '" loading="lazy" decoding="async">';
   // Fade each photo in once it has loaded instead of letting it pop in
   const img = b.firstChild;
   const reveal = () => img.classList.add('loaded');
@@ -196,7 +196,7 @@ const filmPlay = document.getElementById('filmPlay');
 if (filmPlay) filmPlay.addEventListener('click', () => {
   const frame = document.createElement('iframe');
   frame.src = 'https://www.youtube-nocookie.com/embed/' + filmPlay.dataset.video + '?autoplay=1&rel=0&playsinline=1';
-  frame.title = 'Rj and Kate prenup film';
+  frame.title = 'RJ and Kate prenup film';
   frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   frame.allowFullscreen = true;
   filmPlay.replaceWith(frame);
